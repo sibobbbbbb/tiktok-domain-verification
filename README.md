@@ -1,1 +1,3 @@
-tiktok-developers-site-verification=neeZ7t27f9x6EMnMt781Ip9Dk5uJbUJz
+# TikTok domain verification
+
+Repository ini hanya berisi file verifikasi alamat URL untuk aplikasi TikTok for Developers Bedah Kasus Tech.
